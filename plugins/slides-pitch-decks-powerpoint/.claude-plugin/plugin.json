@@ -1,7 +1,7 @@
 {
   "name": "slides-pitch-decks-powerpoint",
   "displayName": "Slides, Pitch Decks & PowerPoint by Slaide",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Slides, investor pitch decks & PowerPoint (.pptx) builder: draft consulting decks and update individual slides cleanly.",
   "author": {
     "name": "Slaide",
@@ -26,5 +26,10 @@
     "sales deck",
     "company template"
   ],
-  "mcpServers": "./.mcp.json"
+  "mcpServers": {
+    "slaide": {
+      "type": "http",
+      "url": "https://app.slaide.de/api/mcp"
+    }
+  }
 }

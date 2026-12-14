@@ -15,9 +15,3 @@ This plugin connects to Slaide's remote OAuth 2.1 MCP server at `https://app.sla
 - Documentation: https://www.slaide.de/ai-assistants
 - Privacy Policy: https://www.slaide.de/privacy
 - Support: info@slaide.de
-
-## Install in Claude Code
-
-```text
-/plugin install ai-presentation-maker --marketplace slaide-claude-plugins
-```

@@ -1,7 +1,7 @@
 {
   "name": "ai-presentation-maker",
   "displayName": "AI Presentation Maker by Slaide",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "AI presentation maker: turn prompts, notes, URLs or PDFs into editable PowerPoint (.pptx) slide decks, pitch decks & reports.",
   "author": {
     "name": "Slaide",
@@ -26,5 +26,10 @@
     "pdf to powerpoint",
     "deck"
   ],
-  "mcpServers": "./.mcp.json"
+  "mcpServers": {
+    "slaide": {
+      "type": "http",
+      "url": "https://app.slaide.de/api/mcp"
+    }
+  }
 }

@@ -1,7 +1,7 @@
 {
   "name": "word-reports-excel-proposals",
   "displayName": "Word Reports & Excel Proposals by Slaide",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Word (.docx) client proposals, business reports & Excel (.xlsx) workbooks built cleanly from chat briefs, notes or PDFs.",
   "author": {
     "name": "Slaide",
@@ -26,5 +26,10 @@
     "spreadsheet",
     "financial model"
   ],
-  "mcpServers": "./.mcp.json"
+  "mcpServers": {
+    "slaide": {
+      "type": "http",
+      "url": "https://app.slaide.de/api/mcp"
+    }
+  }
 }

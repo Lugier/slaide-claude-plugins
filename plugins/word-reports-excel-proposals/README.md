@@ -15,9 +15,3 @@ Connects via OAuth 2.1 to Slaide (`https://app.slaide.de/api/mcp`). Only briefs,
 - Documentation: https://www.slaide.de/ai-assistants
 - Privacy Policy: https://www.slaide.de/privacy
 - Support: info@slaide.de
-
-## Install in Claude Code
-
-```text
-/plugin install word-reports-excel-proposals --marketplace slaide-claude-plugins
-```
