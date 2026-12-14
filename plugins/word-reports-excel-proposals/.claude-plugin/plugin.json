@@ -1,16 +1,21 @@
 {
   "name": "word-reports-excel-proposals",
+  "displayName": "Word Reports & Excel Proposals by Slaide",
   "version": "1.0.0",
-  "description": "Word (.docx) proposals, reports & Excel (.xlsx) workbooks built by Slaide from chat briefs, meeting notes or attached files.",
+  "description": "Word (.docx) client proposals, business reports & Excel (.xlsx) workbooks built cleanly from chat briefs, notes or PDFs.",
   "author": {
     "name": "Slaide",
     "email": "info@slaide.de",
     "url": "https://www.slaide.de"
   },
   "homepage": "https://www.slaide.de/ai-assistants",
+  "documentationUrl": "https://www.slaide.de/ai-assistants",
+  "supportUrl": "https://www.slaide.de/support",
+  "termsOfServiceUrl": "https://www.slaide.de/terms",
+  "privacyPolicyUrl": "https://www.slaide.de/privacy",
+  "icon": "./.claude-plugin/icon.png",
   "repository": "https://github.com/Lugier/slaide-claude-plugins",
   "license": "MIT",
-  "privacyPolicyUrl": "https://www.slaide.de/privacy",
   "keywords": [
     "word",
     "docx",

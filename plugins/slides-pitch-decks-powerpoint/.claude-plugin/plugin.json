@@ -1,16 +1,21 @@
 {
   "name": "slides-pitch-decks-powerpoint",
+  "displayName": "Slides, Pitch Decks & PowerPoint by Slaide",
   "version": "1.0.0",
-  "description": "Slides, pitch decks & PowerPoint (.pptx) builder: create investor pitch decks, sales slides and company-template presentations with single-slide edits.",
+  "description": "Slides, investor pitch decks & PowerPoint (.pptx) builder: draft consulting decks and update individual slides cleanly.",
   "author": {
     "name": "Slaide",
     "email": "info@slaide.de",
     "url": "https://www.slaide.de"
   },
   "homepage": "https://www.slaide.de/ai-assistants",
+  "documentationUrl": "https://www.slaide.de/ai-assistants",
+  "supportUrl": "https://www.slaide.de/support",
+  "termsOfServiceUrl": "https://www.slaide.de/terms",
+  "privacyPolicyUrl": "https://www.slaide.de/privacy",
+  "icon": "./.claude-plugin/icon.png",
   "repository": "https://github.com/Lugier/slaide-claude-plugins",
   "license": "MIT",
-  "privacyPolicyUrl": "https://www.slaide.de/privacy",
   "keywords": [
     "slides",
     "slide deck",
