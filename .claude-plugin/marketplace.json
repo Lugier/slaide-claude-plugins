@@ -1,0 +1,28 @@
+{
+  "name": "slaide-claude-plugins",
+  "owner": {
+    "name": "Slaide",
+    "email": "info@slaide.de"
+  },
+  "metadata": {
+    "description": "Official Slaide plugin marketplace for Claude: AI Presentation Maker, Slides & Pitch Decks (.pptx), and Word (.docx) / Excel (.xlsx) Office workflows connected to https://app.slaide.de/api/mcp.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ai-presentation-maker",
+      "source": "./plugins/ai-presentation-maker",
+      "description": "AI presentation maker: turn prompts, notes, URLs or PDFs into editable PowerPoint (.pptx) slide decks with Slaide."
+    },
+    {
+      "name": "slides-pitch-decks-powerpoint",
+      "source": "./plugins/slides-pitch-decks-powerpoint",
+      "description": "Slides, pitch decks & PowerPoint (.pptx) builder: investor decks, sales slides and single-slide edits on company templates."
+    },
+    {
+      "name": "word-reports-excel-proposals",
+      "source": "./plugins/word-reports-excel-proposals",
+      "description": "Word (.docx) proposals, reports & Excel (.xlsx) workbooks built by Slaide from chat briefs, meeting notes or attached files."
+    }
+  ]
+}

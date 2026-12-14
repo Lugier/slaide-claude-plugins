@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "slaide": {
+      "type": "http",
+      "url": "https://app.slaide.de/api/mcp"
+    }
+  }
+}

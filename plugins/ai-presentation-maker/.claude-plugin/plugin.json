@@ -1,0 +1,25 @@
+{
+  "name": "ai-presentation-maker",
+  "version": "1.0.0",
+  "description": "AI presentation maker: turn prompts, notes, URLs or PDFs into editable PowerPoint (.pptx) slide decks with Slaide.",
+  "author": {
+    "name": "Slaide",
+    "email": "info@slaide.de",
+    "url": "https://www.slaide.de"
+  },
+  "homepage": "https://www.slaide.de/ai-assistants",
+  "repository": "https://github.com/Lugier/slaide-claude-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.slaide.de/privacy",
+  "keywords": [
+    "ai presentation maker",
+    "presentation maker",
+    "presentation generator",
+    "powerpoint",
+    "pptx",
+    "slides",
+    "pdf to powerpoint",
+    "deck"
+  ],
+  "mcpServers": "./.mcp.json"
+}
